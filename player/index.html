@@ -43,7 +43,9 @@
           font-size: 1.6rem;
         }
       </style>
-    </head>
+    <link rel="stylesheet" href="\assets\css\APlayer.min.css" class="aplayer-style-marker">
+<script src="\assets\js\APlayer.min.js" class="aplayer-script-marker"></script>
+</head>
   </html>
 </html>
 
@@ -75,68 +77,15 @@
        
     <div class="article-entry" itemprop="articleBody">
        
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
-
-<div class="player-wrap">
-  <div id="aplayer"></div>
-  <h2>歌曲介绍</h2>
-  <div id="song-intro"></div>
-</div>
-
-<style>
-.player-wrap{max-width:860px;margin:0 auto}
-#aplayer{margin-bottom:24px}
-#song-intro .item{
-  padding:16px 18px;margin-bottom:14px;border-radius:12px;
-  background:rgba(127,127,127,.06);border-left:3px solid #6aa9ff;
-}
-#song-intro .item h3{margin:0 0 6px;font-size:17px}
-#song-intro .item .meta{font-size:13px;opacity:.6;margin-bottom:8px}
-#song-intro .item p{margin:0;line-height:1.8}
-#song-intro .tag{
-  display:inline-block;font-size:12px;padding:2px 8px;margin:8px 6px 0 0;
-  border-radius:10px;background:rgba(106,169,255,.15);color:#6aa9ff;
-}
-</style>
-
-<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
-<script>
-// 👇 只改这里：一首歌一条，播放器和下方介绍会同时更新
-var SONGS = [
-  {
-    name:   "バアドケージ",
-    artist: "DOLLCHESTRA",
-    url:    "/player/バアドケージ.mp3",
-    cover:  "/player/バアドケージ.jpg",
-    intro:  "是备考时完全不敢听的歌，开头特别令人惆怅。",
-    tags:   ["最好的dc！"]
-    crossOrigin: "anonymous"
-  }
- 
-];
-
-var ap = new APlayer({
-  container: document.getElementById("aplayer"),
-  listFolded: false,   // 播放列表默认展开
-  listMaxHeight: "320px",
-  audio: SONGS.map(function (s) {
-    return { name: s.name, artist: s.artist, url: s.url, cover: s.cover, lrc: s.lrc };
-  })
-});
-
-document.getElementById("song-intro").innerHTML = SONGS.map(function (s) {
-  var tags = s.tags ? s.tags.map(function (t) {
-    return '<span class="tag">' + t + "</span>";
-  }).join("") : "";
-  return '<div class="item">'
-    + "<h3>" + s.name + "</h3>"
-    + '<div class="meta">' + s.artist + "</div>"
-    + "<p>" + s.intro + "</p>"
-    + tags
-    + "</div>";
-}).join("");
-</script>
-
+  
+        <div id="aplayer-ckdjsNjW" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
+			  <script>
+				  var options = {"narrow":false,"autoplay":false,"showlrc":0,"preload":"none","listmaxheight":"450px","theme":"#ad7a86","music":[{"title":"バアドケージ","author":"Shirfine","url":"/music/バアドケージ.mp3","pic":"/music/cover/バアドケージ.jpg"}]};
+				  options.element = document.getElementById("aplayer-ckdjsNjW");
+				  var ap = new APlayer(options);
+			    window.aplayers || (window.aplayers = []);
+				  window.aplayers.push(ap);
+			  </script>
  
       <!-- reward -->
       
