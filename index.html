@@ -172,6 +172,60 @@
     
     
     <article
+  id="post-261217我的博客有播放器辣"
+  class="article article-type-post"
+  itemscope
+  itemprop="blogPost"
+  data-scroll-reveal
+>
+  <div class="article-inner">
+    
+    <header class="article-header">
+       
+<h2 itemprop="name">
+  <a class="article-title" href="/2026/12/17/261217%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2%E6%9C%89%E6%92%AD%E6%94%BE%E5%99%A8%E8%BE%A3/"
+    >261217我的博客有播放器辣</a> 
+</h2>
+ 
+
+      
+    </header>
+     
+    <div class="article-meta">
+      <a href="/2026/12/17/261217%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2%E6%9C%89%E6%92%AD%E6%94%BE%E5%99%A8%E8%BE%A3/" class="article-date">
+  <time datetime="2026-12-17T04:43:52.000Z" itemprop="datePublished">2026-12-17</time>
+</a>    
+    </div>
+      
+    <div class="article-entry" itemprop="articleBody">
+       
+  <p>#总结：我和我的恩师豆包</p>
+<p>之前不是列出了本网站的建设计划嘛，虽然冬天人容易犯懒，这个博客也没人看，但是拖着总还是不好。<br>但是要弄出来还是很麻烦。</p>
+<p>首先考虑的是上传本地MP3的方案。网上视频相关内容都是从音乐网站导入歌单生成播放器的方式，没有太大的参考性，所以只能问豆包了。豆包帮我写了aplayerlist生成的代码，一开始总是报错，不知道啥情况，后面发现可能是歌名是日文的原因，非 ASCII 文件名容易翻车，改了之后可算没有报错了，但是要加载很长的时间，此时已是晚上11点，洗洗睡了。</p>
+<p>今天接着弄。既然本地文件加载耗时，那还是连接音乐网站的歌单算了。这条路确实很简单，然而就在我满心欢喜的以为可算弄好的时候，歌单4首歌三首报错放不了，豆包看了下f12的报错内容，说是那三首歌的 api.i-meto.com 这个公共 Meting 接口已经挂了。叹气，编程果然也是一件符合螺旋式发展的事情啊。所以最后，又换回了上传本地的方案，虽然很卡，但是这次把MP3文件换成了格式小一点的ogg格式（虽然也就小了1mb）。。。</p>
+<p>就这样吧，有点心累了。以后有时间再弄个全局吸底的播放器。</p>
+ 
+      <!-- reward -->
+      
+    </div>
+    
+
+    <!-- copyright -->
+    
+    <footer class="article-footer">
+       
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%97%A5%E8%AE%B0/" rel="tag">日记</a></li></ul>
+
+    </footer>
+  </div>
+
+   
+   
+  
+</article>
+
+    
+    <article
   id="post-261213睡不着的夜晚在想些什么"
   class="article article-type-post"
   itemscope
@@ -255,12 +309,13 @@
       
     <div class="article-entry" itemprop="articleBody">
        
-  <h1 id="网站未来构建计划"><a href="#网站未来构建计划" class="headerlink" title="网站未来构建计划"></a>网站未来构建计划</h1><h2 id="又名：网站完善to-do-list"><a href="#又名：网站完善to-do-list" class="headerlink" title="又名：网站完善to do list"></a>又名：网站完善to do list</h2><h3 id="1-添加播放器功能，做一个“人生十曲”板块"><a href="#1-添加播放器功能，做一个“人生十曲”板块" class="headerlink" title="1.添加播放器功能，做一个“人生十曲”板块"></a>1.添加播放器功能，做一个“人生十曲”板块</h3><p>每一首歌添加专辑封面、最喜欢的一句歌词、喜欢的理由</p>
-<h3 id="2-添加时间轴功能"><a href="#2-添加时间轴功能" class="headerlink" title="2.添加时间轴功能"></a>2.添加时间轴功能</h3><p>把本博客的文章发布时间用时间轴体现<br>做一个“上岸记录”，记录每次考试的情况、从中得到的经验、备注</p>
+  <h1 id="网站未来构建计划"><a href="#网站未来构建计划" class="headerlink" title="网站未来构建计划"></a>网站未来构建计划</h1><h2 id="又名：网站完善to-do-list"><a href="#又名：网站完善to-do-list" class="headerlink" title="又名：网站完善to do list"></a>又名：网站完善to do list</h2><h3 id="1-添加全局吸底的播放器功能"><a href="#1-添加全局吸底的播放器功能" class="headerlink" title="1.添加全局吸底的播放器功能"></a>1.添加全局吸底的播放器功能</h3><p>每一首歌添加最喜欢的一句歌词</p>
+<h3 id="2-添加时间轴功能"><a href="#2-添加时间轴功能" class="headerlink" title="2.添加时间轴功能"></a>2.添加时间轴功能</h3><p>做一个“上岸记录”，记录每次考试的情况、从中得到的经验、备注</p>
 <h3 id="3-完善侧边栏功能"><a href="#3-完善侧边栏功能" class="headerlink" title="3.完善侧边栏功能"></a>3.完善侧边栏功能</h3><p>做到每个侧边栏按钮点进去都有内容</p>
 <h3 id="4-更换网站背景"><a href="#4-更换网站背景" class="headerlink" title="4.更换网站背景"></a>4.更换网站背景</h3><p>目前用豆包生成了1张头像和两张壁纸，有时间替换上来</p>
 <h3 id="5-规范tag"><a href="#5-规范tag" class="headerlink" title="5.规范tag"></a>5.规范tag</h3><p>确定要做哪些tag，规范每篇文章的tag</p>
-<p>（待完成、待更新）</p>
+<p>————————————————–分割线————————————————————–</p>
+<p><strong>20261217更新</strong><br>新增了播放器页面</p>
  
       <!-- reward -->
       
