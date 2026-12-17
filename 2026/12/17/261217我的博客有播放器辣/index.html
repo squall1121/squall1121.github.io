@@ -98,14 +98,15 @@
  
     </div>
       
+    <div class="tocbot"></div>
+
 
 
 
   
     <div class="article-entry" itemprop="articleBody">
        
-  <p>#总结：我和我的恩师豆包</p>
-<p>之前不是列出了本网站的建设计划嘛，虽然冬天人容易犯懒，这个博客也没人看，但是拖着总还是不好。<br>但是要弄出来还是很麻烦。</p>
+  <h1 id="总结：我和我的恩师豆包"><a href="#总结：我和我的恩师豆包" class="headerlink" title="总结：我和我的恩师豆包"></a>总结：我和我的恩师豆包</h1><p>之前不是列出了本网站的建设计划嘛，虽然冬天人容易犯懒，这个博客也没人看，但是拖着总还是不好。<br>但是要弄出来还是很麻烦。</p>
 <p>首先考虑的是上传本地MP3的方案。网上视频相关内容都是从音乐网站导入歌单生成播放器的方式，没有太大的参考性，所以只能问豆包了。豆包帮我写了aplayerlist生成的代码，一开始总是报错，不知道啥情况，后面发现可能是歌名是日文的原因，非 ASCII 文件名容易翻车，改了之后可算没有报错了，但是要加载很长的时间，此时已是晚上11点，洗洗睡了。</p>
 <p>今天接着弄。既然本地文件加载耗时，那还是连接音乐网站的歌单算了。这条路确实很简单，然而就在我满心欢喜的以为可算弄好的时候，歌单4首歌三首报错放不了，豆包看了下f12的报错内容，说是那三首歌的 api.i-meto.com 这个公共 Meting 接口已经挂了。叹气，编程果然也是一件符合螺旋式发展的事情啊。所以最后，又换回了上传本地的方案，虽然很卡，但是这次把MP3文件换成了格式小一点的ogg格式（虽然也就小了1mb）。。。</p>
 <p>就这样吧，有点心累了。以后有时间再弄个全局吸底的播放器。</p>
@@ -220,7 +221,7 @@
     <ul>
       <li>
         Copyrights &copy;
-        2015-2026
+        2026
         <i class="ri-heart-fill heart_icon"></i> John Doe
       </li>
     </ul>
@@ -580,6 +581,23 @@
 </script>
 
 
+    
+    <div id="music">
+    
+    
+    
+    <iframe frameborder="no" border="1" marginwidth="0" marginheight="0" width="200" height="52"
+        src="//music.163.com/outchain/player?type=2&id=18739760562&auto=1&height=32"></iframe>
+</div>
+
+<style>
+    #music {
+        position: fixed;
+        right: 15px;
+        bottom: 0;
+        z-index: 998;
+    }
+</style>
     
     
 
