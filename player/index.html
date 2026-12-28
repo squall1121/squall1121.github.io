@@ -78,10 +78,10 @@
     <div class="article-entry" itemprop="articleBody">
        
   <h2 id="MY-PLAYLIST："><a href="#MY-PLAYLIST：" class="headerlink" title="MY PLAYLIST："></a>MY PLAYLIST：</h2>
-        <div id="aplayer-XiXLgNhi" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
+        <div id="aplayer-lLPBfVvg" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
 			  <script>
 				  var options = {"narrow":false,"autoplay":false,"showlrc":0,"preload":"none","listmaxheight":"450px","theme":"#ad7a86","mutex":true,"music":[{"title":"バアドケージ","author":"DOLLCHESTRA","url":"/music/birdcage.ogg","pic":"/music/cover/birdcage.jpg"}]};
-				  options.element = document.getElementById("aplayer-XiXLgNhi");
+				  options.element = document.getElementById("aplayer-lLPBfVvg");
 				  var ap = new APlayer(options);
 			    window.aplayers || (window.aplayers = []);
 				  window.aplayers.push(ap);
@@ -244,19 +244,24 @@
     <aside class="sidebar on">
       <style>
 ul.nav.nav-main {
-  max-height: calc(100vh - 220px);
-  overflow-y: auto;
-  overflow-x: hidden;
+  max-height: calc(100vh - 220px) !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  /* 标准滚动条样式，兼容 Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb transparent;
 }
+
+/* webkit 浏览器（Chrome、Edge） */
 ul.nav.nav-main::-webkit-scrollbar {
-  width: 5px;
+  width: 8px !important;
 }
 ul.nav.nav-main::-webkit-scrollbar-thumb {
-  background: #666;
-  border-radius: 3px;
+  background: #bbbbbb !important;
+  border-radius: 4px !important;
 }
 ul.nav.nav-main::-webkit-scrollbar-track {
-  background: transparent;
+  background: rgba(255,255,255,0.08) !important;
 }
 </style>
 
