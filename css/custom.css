@@ -4,8 +4,6 @@
 }
 .sidebar.on {
   left: 0;
-/* 给绝对定位的底部图标建立定位容器 */
-  position: relative;
 }
 .content.on {
   margin-left: 0 !important;
@@ -42,14 +40,25 @@
     transform: translateX(0);
   }
 }
-/* 大屏菜单滚动 + 底部图标固定方案 */
+/* 大屏：侧边 flex 分配空间 */
 @media (min-width: 768px) {
+  .sidebar.on {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+/* 顶部 logo、标题：不压缩 */
+/* 菜单滚动主体：吃掉剩下所有高度，溢出滚动 */
+/* 底部图标栏：固定在侧边最底部，不跟着滚 */
+  }
+  .sidebar.on > .sidebar-header {
+    flex-shrink: 0;
+  }
   .sidebar.on .nav-main {
-/* 用 vh 兼容更老浏览器，预留顶部+底部高度 */
-    max-height: calc(100vh - 160px);
+    flex: 1;
+    min-height: 0;
     overflow-y: auto;
     overflow-x: hidden;
-    padding-bottom: 20px;
   }
   .sidebar.on .nav-main::-webkit-scrollbar {
     width: 5px;
@@ -59,11 +68,7 @@
     border-radius: 3px;
   }
   .sidebar.on .navbar-bottom {
-    position: absolute;
-    bottom: 16px;
-    left: 0;
-    right: 0;
-    padding: 16px 0;
-    background: inherit;
+    flex-shrink: 0;
+    padding: 20px 0;
   }
 }
