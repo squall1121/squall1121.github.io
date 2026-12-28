@@ -78,10 +78,10 @@
     <div class="article-entry" itemprop="articleBody">
        
   <h2 id="MY-PLAYLIST："><a href="#MY-PLAYLIST：" class="headerlink" title="MY PLAYLIST："></a>MY PLAYLIST：</h2>
-        <div id="aplayer-OjvyrFJY" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
+        <div id="aplayer-wZewodAi" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
 			  <script>
 				  var options = {"narrow":false,"autoplay":false,"showlrc":0,"preload":"none","listmaxheight":"450px","theme":"#ad7a86","mutex":true,"music":[{"title":"バアドケージ","author":"DOLLCHESTRA","url":"/music/birdcage.ogg","pic":"/music/cover/birdcage.jpg"}]};
-				  options.element = document.getElementById("aplayer-OjvyrFJY");
+				  options.element = document.getElementById("aplayer-wZewodAi");
 				  var ap = new APlayer(options);
 			    window.aplayers || (window.aplayers = []);
 				  window.aplayers.push(ap);
@@ -243,22 +243,40 @@
     </div>
     <aside class="sidebar on">
       <style>
-aside.sidebar {
+/* 放开父容器限制，允许子元素滚动 */
+aside.sidebar.on {
   height: 100vh !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+nav.navbar {
+  flex: 1;
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 0 !important;
+}
+ul.nav.nav-main {
+  flex: 1;
+  min-height: 0 !important;
   overflow-y: auto !important;
   overflow-x: hidden !important;
-  scrollbar-width: thin;
-  scrollbar-color: #ddd transparent;
+  padding-right: 6px !important;
 }
-aside.sidebar::-webkit-scrollbar {
-  width: 7px !important;
+/* 滚动条样式，深色侧边显眼 */
+ul.nav.nav-main::-webkit-scrollbar {
+  width: 8px !important;
 }
-aside.sidebar::-webkit-scrollbar-thumb {
+ul.nav.nav-main::-webkit-scrollbar-thumb {
   background: #dddddd !important;
   border-radius: 4px !important;
 }
-aside.sidebar::-webkit-scrollbar-track {
-  background: rgba(255,255,255,0.06) !important;
+ul.nav.nav-main::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+ul.nav.nav-main {
+  scrollbar-width: thin;
+  scrollbar-color: #dddddd rgba(255, 255, 255, 0.12);
 }
 </style>
 
