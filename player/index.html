@@ -78,10 +78,10 @@
     <div class="article-entry" itemprop="articleBody">
        
   <h2 id="MY-PLAYLIST："><a href="#MY-PLAYLIST：" class="headerlink" title="MY PLAYLIST："></a>MY PLAYLIST：</h2>
-        <div id="aplayer-GJoHamev" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
+        <div id="aplayer-ZLfeontW" class="aplayer aplayer-tag-marker" style="margin-bottom: 20px;"></div>
 			  <script>
 				  var options = {"narrow":false,"autoplay":false,"showlrc":0,"preload":"none","listmaxheight":"450px","theme":"#ad7a86","mutex":true,"music":[{"title":"バアドケージ","author":"DOLLCHESTRA","url":"/music/birdcage.ogg","pic":"/music/cover/birdcage.jpg"}]};
-				  options.element = document.getElementById("aplayer-GJoHamev");
+				  options.element = document.getElementById("aplayer-ZLfeontW");
 				  var ap = new APlayer(options);
 			    window.aplayers || (window.aplayers = []);
 				  window.aplayers.push(ap);
@@ -242,7 +242,25 @@
 
     </div>
     <aside class="sidebar on">
-      <button class="navbar-toggle"></button>
+      <style>
+ul.nav.nav-main {
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+ul.nav.nav-main::-webkit-scrollbar {
+  width: 5px;
+}
+ul.nav.nav-main::-webkit-scrollbar-thumb {
+  background: #666;
+  border-radius: 3px;
+}
+ul.nav.nav-main::-webkit-scrollbar-track {
+  background: transparent;
+}
+</style>
+
+<button class="navbar-toggle"></button>
 <nav class="navbar">
   
   <div class="logo">

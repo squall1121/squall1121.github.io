@@ -574,7 +574,25 @@
 
     </div>
     <aside class="sidebar on">
-      <button class="navbar-toggle"></button>
+      <style>
+ul.nav.nav-main {
+  max-height: calc(100vh - 220px);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+ul.nav.nav-main::-webkit-scrollbar {
+  width: 5px;
+}
+ul.nav.nav-main::-webkit-scrollbar-thumb {
+  background: #666;
+  border-radius: 3px;
+}
+ul.nav.nav-main::-webkit-scrollbar-track {
+  background: transparent;
+}
+</style>
+
+<button class="navbar-toggle"></button>
 <nav class="navbar">
   
   <div class="logo">
