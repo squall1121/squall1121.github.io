@@ -283,27 +283,25 @@
     </div>
     <aside class="sidebar on">
       <style>
-ul.nav.nav-main {
-  max-height: calc(100vh - 220px) !important;
-  overflow-y: scroll !important;
+aside.sidebar {
+  height: 100vh !important;
+  overflow-y: auto !important;
   overflow-x: hidden !important;
-  /* 标准滚动条样式，兼容 Firefox */
   scrollbar-width: thin;
-  scrollbar-color: #bbbbbb transparent;
+  scrollbar-color: #ddd transparent;
 }
-
-/* webkit 浏览器（Chrome、Edge） */
-ul.nav.nav-main::-webkit-scrollbar {
-  width: 8px !important;
+aside.sidebar::-webkit-scrollbar {
+  width: 7px !important;
 }
-ul.nav.nav-main::-webkit-scrollbar-thumb {
-  background: #bbbbbb !important;
+aside.sidebar::-webkit-scrollbar-thumb {
+  background: #dddddd !important;
   border-radius: 4px !important;
 }
-ul.nav.nav-main::-webkit-scrollbar-track {
-  background: rgba(255,255,255,0.08) !important;
+aside.sidebar::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.06) !important;
 }
 </style>
+
 
 <button class="navbar-toggle"></button>
 <nav class="navbar">
