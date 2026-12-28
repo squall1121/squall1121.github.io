@@ -285,115 +285,124 @@
       <style>
 /* 放开父容器限制，允许子元素滚动 */
 aside.sidebar.on {
-  height: 100vh !important;
-  overflow: hidden !important;
-  display: flex !important;
-  flex-direction: column !important;
+    height: 100vh !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
 }
 nav.navbar {
-  flex: 1;
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+}
+/* 上面主菜单容器，吃掉剩余高度，溢出滚动 */
+nav.navbar:first-of-type {
+    flex: 1;
 }
 ul.nav.nav-main {
-  flex: 1;
-  min-height: 0 !important;
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-  padding-right: 6px !important;
+    flex: 1;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding-right: 6px !important;
 }
 /* 滚动条样式，深色侧边显眼 */
 ul.nav.nav-main::-webkit-scrollbar {
-  width: 8px !important;
+    width: 8px !important;
 }
 ul.nav.nav-main::-webkit-scrollbar-thumb {
-  background: #dddddd !important;
-  border-radius: 4px !important;
+    background: #dddddd !important;
+    border-radius: 4px !important;
 }
 ul.nav.nav-main::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.12) !important;
+    background: rgba(255, 255, 255, 0.12) !important;
 }
 ul.nav.nav-main {
-  scrollbar-width: thin;
-  scrollbar-color: #dddddd rgba(255, 255, 255, 0.12);
+    scrollbar-width: thin;
+    scrollbar-color: #dddddd rgba(255, 255, 255, 0.12);
+}
+/* 底部搜索RSS栏：禁止收缩，固定在最底下 */
+nav.navbar.navbar-bottom {
+    flex-shrink: 0 !important;
+    padding: 10px 0 !important;
 }
 </style>
 
 
 <button class="navbar-toggle"></button>
 <nav class="navbar">
-  
-  <div class="logo">
-    <a href="/"><img src="/images/ayer-side.svg" alt="Squall&#39;s Island"></a>
-  </div>
-  
-  <ul class="nav nav-main">
     
-    <li class="nav-item">
-      <a class="nav-item-link" href="/">主页</a>
-    </li>
+    <div class="logo">
+        <a href="/"><img src="/images/ayer-side.svg" alt="Squall&#39;s Island"></a>
+    </div>
     
-    <li class="nav-item">
-      <a class="nav-item-link" href="/archives">归档</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/categories">分类</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/tags">标签</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/kaogong/">考公</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/tags/%E6%97%85%E8%A1%8C/">旅行</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" target="_blank" rel="noopener" href="http://shenyu-vip.lofter.com">摄影</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/friends">友链</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/player/">播放器</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/2019/about">关于我</a>
-    </li>
-    
-  </ul>
+    <ul class="nav nav-main">
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/">主页</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/archives">归档</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/categories">分类</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/tags">标签</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/kaogong/">考公</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/tags/%E6%97%85%E8%A1%8C/">旅行</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" target="_blank" rel="noopener" href="http://shenyu-vip.lofter.com">摄影</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/friends">友链</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/player/">播放器</a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-item-link" href="/2019/about">关于我</a>
+        </li>
+        
+    </ul>
 </nav>
 <nav class="navbar navbar-bottom">
-  <ul class="nav">
-    <li class="nav-item">
-      
-      <a class="nav-item-link nav-item-search"  title="Search">
-        <i class="ri-search-line"></i>
-      </a>
-      
-      
-      <a class="nav-item-link" target="_blank" href="/atom.xml" title="RSS Feed">
-        <i class="ri-rss-line"></i>
-      </a>
-      
-    </li>
-  </ul>
+    <ul class="nav">
+        <li class="nav-item">
+            
+            <a class="nav-item-link nav-item-search"  title="Search">
+                <i class="ri-search-line"></i>
+            </a>
+            
+            
+            <a class="nav-item-link" target="_blank" href="/atom.xml" title="RSS Feed">
+                <i class="ri-rss-line"></i>
+            </a>
+            
+        </li>
+    </ul>
 </nav>
 <div class="search-form-wrap">
-  <div class="local-search local-search-plugin">
+    <div class="local-search local-search-plugin">
   <input type="search" id="local-search-input" class="local-search-input" placeholder="Search...">
   <div id="local-search-result" class="local-search-result"></div>
 </div>
 </div>
+
     </aside>
     <div id="mask"></div>
 

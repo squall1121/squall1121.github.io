@@ -4,6 +4,10 @@
 }
 .sidebar.on {
   left: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
 }
 .content.on {
   margin-left: 0 !important;
@@ -42,7 +46,8 @@
 }
 @media (min-width: 768px) {
   .sidebar.on .nav {
-    max-height: calc(100vh - 80px);
+    flex: 1;
+    min-height: 0;
     overflow-y: auto;
     overflow-x: hidden;
   }
@@ -52,5 +57,9 @@
   .sidebar.on .nav::-webkit-scrollbar-thumb {
     background: rgba(255,255,255,0.25);
     border-radius: 3px;
+  }
+  .sidebar.on .sidebar-bottom-fix {
+    flex-shrink: 0;
+    padding: 16px 0;
   }
 }
