@@ -41,11 +41,34 @@
   }
 }
 @media (min-width: 768px) {
+  aside.sidebar.on {
+    height: 100dvh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    position: relative !important;
+  }
+  aside.sidebar.on .navbar-toggle,
+  aside.sidebar.on .logo {
+    flex-shrink: 0 !important;
+  }
+  aside.sidebar.on nav.navbar {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 !important;
+    overflow: hidden !important;
+  }
   aside.sidebar.on ul.nav.nav-main {
-    max-height: calc(100dvh - 220px) !important;
+    flex: 1 !important;
+    min-height: 0 !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
-    padding-bottom: 110px !important;
+  }
+  .navbar-bottom {
+    position: static !important;
+    flex-shrink: 0 !important;
+    padding: 16px 0 !important;
+    width: auto !important;
   }
   aside.sidebar.on ul.nav.nav-main::-webkit-scrollbar {
     width: 5px;
