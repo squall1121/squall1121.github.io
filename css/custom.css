@@ -1,5 +1,5 @@
 .sidebar {
-  left: -8rem;
+  left: -$aside-width;
   width: 8rem;
 }
 .sidebar.on {
@@ -31,7 +31,7 @@
     left: 0;
   }
   .sidebar.on {
-    left: -8rem;
+    left: -$aside-width;
   }
   .content {
     transform: translateX(8rem);
@@ -40,44 +40,29 @@
     transform: translateX(0);
   }
 }
+/* ===== 新增：大屏侧边菜单滚动 + 底部图标固定（stylus原生写法）===== */
 @media (min-width: 768px) {
-  aside.sidebar.on {
-    height: 100dvh !important;
-    display: flex !important;
-    flex-direction: column !important;
-    overflow: hidden !important;
-    position: relative !important;
+  .sidebar.on .nav-main {
+    max-height: calc(100dvh - 150px);
+    overflow-y: auto;
+    overflow-x: hidden;
+/* 给底部图标预留空间，防止文字盖住图标 */
+    padding-bottom: 90px;
   }
-  aside.sidebar.on .navbar-toggle,
-  aside.sidebar.on .logo {
-    flex-shrink: 0 !important;
-  }
-  aside.sidebar.on nav.navbar {
-    display: flex !important;
-    flex-direction: column !important;
-    flex: 1 !important;
-    overflow: hidden !important;
-  }
-  aside.sidebar.on ul.nav.nav-main {
-    flex: 1 !important;
-    min-height: 0 !important;
-    overflow-y: auto !important;
-    overflow-x: hidden !important;
-  }
-  .navbar-bottom {
-    position: static !important;
-    flex-shrink: 0 !important;
-    padding: 16px 0 !important;
-    width: auto !important;
-  }
-  aside.sidebar.on ul.nav.nav-main::-webkit-scrollbar {
+  .sidebar.on .nav-main::-webkit-scrollbar {
     width: 5px;
   }
-  aside.sidebar.on ul.nav.nav-main::-webkit-scrollbar-thumb {
+  .sidebar.on .nav-main::-webkit-scrollbar-thumb {
     background: rgba(255,255,255,0.25);
     border-radius: 3px;
   }
-  aside.sidebar.on ul.nav.nav-main {
+  .sidebar.on .navbar-bottom {
+    position: sticky;
+    bottom: 0;
+    background: inherit;
+    padding: 16px 0;
+  }
+  .nav-main {
     scrollbar-width: thin;
     scrollbar-color: rgba(255,255,255,0.25) transparent;
   }
