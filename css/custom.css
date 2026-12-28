@@ -4,6 +4,8 @@
 }
 .sidebar.on {
   left: 0;
+/* 给绝对定位的底部图标建立定位容器 */
+  position: relative;
 }
 .content.on {
   margin-left: 0 !important;
@@ -40,14 +42,14 @@
     transform: translateX(0);
   }
 }
-/* ===== 新增：大屏侧边菜单滚动 + 底部图标固定（stylus原生写法）===== */
+/* 大屏菜单滚动 + 底部图标固定方案 */
 @media (min-width: 768px) {
   .sidebar.on .nav-main {
-    max-height: calc(100dvh - 150px);
+/* 用 vh 兼容更老浏览器，预留顶部+底部高度 */
+    max-height: calc(100vh - 160px);
     overflow-y: auto;
     overflow-x: hidden;
-/* 给底部图标预留空间，防止文字盖住图标 */
-    padding-bottom: 90px;
+    padding-bottom: 20px;
   }
   .sidebar.on .nav-main::-webkit-scrollbar {
     width: 5px;
@@ -57,13 +59,11 @@
     border-radius: 3px;
   }
   .sidebar.on .navbar-bottom {
-    position: sticky;
-    bottom: 0;
-    background: inherit;
+    position: absolute;
+    bottom: 16px;
+    left: 0;
+    right: 0;
     padding: 16px 0;
-  }
-  .nav-main {
-    scrollbar-width: thin;
-    scrollbar-color: rgba(255,255,255,0.25) transparent;
+    background: inherit;
   }
 }
