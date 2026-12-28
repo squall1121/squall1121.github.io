@@ -63,14 +63,15 @@
     min-height: 0 !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
-/* 给底部图标预留足够高度，数值按需微调 */
-    padding-bottom: 100px !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
   }
   .navbar-bottom {
-    position: absolute !important;
-    bottom: 16px !important;
-    width: 100% !important;
     flex-shrink: 0 !important;
+    height: 80px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
   }
   aside.sidebar.on ul.nav.nav-main::-webkit-scrollbar {
     width: 5px;
