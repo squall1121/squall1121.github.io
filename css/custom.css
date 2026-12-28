@@ -1,13 +1,9 @@
 .sidebar {
-  left: -$aside-width;
+  left: -8rem;
   width: 8rem;
 }
 .sidebar.on {
   left: 0;
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-  overflow: hidden;
 }
 .content.on {
   margin-left: 0 !important;
@@ -35,7 +31,7 @@
     left: 0;
   }
   .sidebar.on {
-    left: -$aside-width;
+    left: -8rem;
   }
   .content {
     transform: translateX(8rem);
@@ -44,22 +40,52 @@
     transform: translateX(0);
   }
 }
+/* ===== 桌面端侧边栏：菜单独立滚动，底部搜索/RSS 固定贴底 ===== */
 @media (min-width: 768px) {
-  .sidebar.on .nav {
-    flex: 1;
+  aside.sidebar.on {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+/* 主体：logo + 菜单，占满剩余高度 */
+/* 底部搜索/RSS：退出绝对定位，作为固定在底部的正常区块 */
+  }
+  aside.sidebar.on > nav.navbar:first-of-type {
+    flex: 1 1 auto;
     min-height: 0;
-    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+/* 覆盖主题写死的 height:60vh，改成自适应并内部滚动 */
+  }
+  aside.sidebar.on > nav.navbar:first-of-type > .logo {
+    flex: 0 0 auto;
+  }
+  aside.sidebar.on > nav.navbar:first-of-type > ul.nav.nav-main {
+    flex: 1 1 auto;
+    height: auto !important;
+    min-height: 0;
+    overflow-y: auto !important;
     overflow-x: hidden;
+    padding-bottom: 0.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.4) transparent;
   }
-  .sidebar.on .nav::-webkit-scrollbar {
-    width: 5px;
+  aside.sidebar.on > nav.navbar:first-of-type > ul.nav.nav-main::-webkit-scrollbar {
+    width: 6px;
   }
-  .sidebar.on .nav::-webkit-scrollbar-thumb {
-    background: rgba(255,255,255,0.25);
+  aside.sidebar.on > nav.navbar:first-of-type > ul.nav.nav-main::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.4);
     border-radius: 3px;
   }
-  .sidebar.on .sidebar-bottom-fix {
-    flex-shrink: 0;
-    padding: 16px 0;
+  aside.sidebar.on > nav.navbar:first-of-type > ul.nav.nav-main::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  aside.sidebar.on > nav.navbar.navbar-bottom {
+    position: static !important;
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 0 0 6px;
+    border-top: 1px solid rgba(255,255,255,0.12);
   }
 }
